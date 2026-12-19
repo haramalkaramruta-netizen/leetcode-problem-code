@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0151-reverse-words-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
 | [0257-binary-tree-paths](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0257-binary-tree-paths) |
 | [0443-string-compression](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0567-permutation-in-string) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -285,4 +287,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0148-sort-list) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->

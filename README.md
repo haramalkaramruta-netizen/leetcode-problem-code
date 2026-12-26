@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0567-permutation-in-string) |
+| [2716-minimize-string-length](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2716-minimize-string-length) |
 | [3843-first-element-with-unique-frequency](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/3843-first-element-with-unique-frequency) |
 ## Divide and Conquer
 |  |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2716-minimize-string-length](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2716-minimize-string-length) |
 ## String Matching
 |  |
 | ------- |

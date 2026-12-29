@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0724-find-pivot-index) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2643-row-with-maximum-ones](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2643-row-with-maximum-ones) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0567-permutation-in-string) |
+| [0705-design-hashset](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0705-design-hashset) |
 | [1370-increasing-decreasing-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/1370-increasing-decreasing-string) |
 | [2716-minimize-string-length](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2716-minimize-string-length) |
 | [3843-first-element-with-unique-frequency](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/3843-first-element-with-unique-frequency) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0206-reverse-linked-list) |
+| [0705-design-hashset](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
 |  |
@@ -313,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
+| [0705-design-hashset](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0705-design-hashset) |
 ## Manacher
 |  |
 | ------- |
@@ -325,4 +329,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0214-shortest-palindrome) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->

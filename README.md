@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2643-row-with-maximum-ones](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2643-row-with-maximum-ones) |
 | [3843-first-element-with-unique-frequency](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/3843-first-element-with-unique-frequency) |
+| [3978-unique-middle-element](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/3978-unique-middle-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1370-increasing-decreasing-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/1370-increasing-decreasing-string) |
 | [3843-first-element-with-unique-frequency](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/3843-first-element-with-unique-frequency) |
+| [3978-unique-middle-element](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/3978-unique-middle-element) |
 ## Dynamic Programming
 |  |
 | ------- |

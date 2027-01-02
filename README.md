@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0724-find-pivot-index) |
+| [0905-sort-array-by-parity](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0905-sort-array-by-parity) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2643-row-with-maximum-ones](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/2643-row-with-maximum-ones) |
 | [3843-first-element-with-unique-frequency](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/3843-first-element-with-unique-frequency) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0876-middle-of-the-linked-list) |
+| [0905-sort-array-by-parity](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0905-sort-array-by-parity) |
 ## Sorting
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0905-sort-array-by-parity](https://github.com/haramalkaramruta-netizen/leetcode-problem-code/tree/master/0905-sort-array-by-parity) |
 ## Matrix
 |  |
 | ------- |
